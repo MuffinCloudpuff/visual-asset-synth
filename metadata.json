@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 角色织锦 - AI 角色卡架构师",
+  "description": "一个高保真沉浸式工具，供创作者将多个角色视角编织成一个统一的参考图。专为与 Gemini AI 无缝集成而设计，以在创作流程中保持角色的一致性。",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
