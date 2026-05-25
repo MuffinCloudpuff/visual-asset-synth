@@ -1,5 +1,7 @@
 # 角色织锦 AI (Character Tapestry AI)
 
+[![Open in AI Studio](https://img.shields.io/badge/Open_in-Google_AI_Studio-blue?style=for-the-badge&logo=google)](https://ai.studio/apps/a1b2b73c-04e8-4ba6-ae80-62d8cb4707e5)
+
 **一个基于浏览器的专业级视觉资产合成与管理引擎。**
 
 旨在为设计师、开发者以及数字艺术家提供沉浸式的图像处理体验。应用集成了智能抠图、像素级手动修补、瀑布流/水平布局算法，以及一键生成超高分辨率画卷的能力。采用极具物理呼吸感的 “Aura” 玻璃拟物设计语言（支持暗黑/明亮双模切换），在保证极高视觉标准的同时提供了出色的前端性能体验。
